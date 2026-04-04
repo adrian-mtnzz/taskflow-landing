@@ -7,10 +7,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>taskflow-landing</title>
   </head>
-  <body class="flex flex-col items-center">
+  <body class="flex flex-col items-center bg-white">
     
     <!-- Header -->
-    <header class="w-full">
+    <header class="w-full sticky top-0 z-50 bg-white/80 backdrop-blur">
       <div
         class="max-w-7xl mx-auto px-12 py-4 flex items-center justify-between"
       >
@@ -20,11 +20,12 @@
         </div>
 
         <nav class="flex items-center justify-between gap-8">
-          <a href="#funciones">Funciones</a>
-          <a href="#precios">Precios</a>
-          <a href="#testimonios">Testimonios</a>
-          <a href="https://www.ejemplo.com">
-            <button type="button" class="px-6 py-3 bg-indigo-500">
+          <a class="text-sm text-gray-600" href="#funciones">Funciones</a>
+          <a class="text-sm text-gray-600" href="#precios">Precios</a>
+          <a class="text-sm text-gray-600" href="#testimonios">Testimonios</a>
+          <a class="text-sm text-gray-600" href="https://www.ejemplo.com">
+            <button type="button" class="px-6 py-3 bg-indigo-600 border border-gray-100 rounded-lg text-white font-medium
+            ">
               Empezar gratis
             </button>
           </a>
@@ -34,40 +35,40 @@
 
     <!-- Hero Section -->
     <section
-      class="flex flex-col items-center justify-center py-20 px-24 text-center gap-4"
+      class="flex flex-col items-center justify-center rounded-t-2xl rounded-b-lg py-20 px-24 my-10 text-center gap-4 bg-linear-to-b from-indigo-50 to-white"
     >
-      <span class="border rounded px-6 py-2"
+      <span class="bg-indigo-50 text-sm font-medium text-indigo-700 border border-gray-100 rounded-full px-6 py-2"
         >La herramienta #1 en productividad</span
       >
-      <h1 class="text-5xl font-bold">
+      <h1 class="bg-linear-to-r from-indigo-600 via-violet-700 to-purple-600 bg-clip-text text-transparent text-5xl font-extrabold tracking-tight">
         Organiza tu equipo <br />
         Potencia tus proyectos
       </h1>
-      <p>
+      <h3 class="text-lg text-gray-600">
         Potencia tus proyectos mejorando la organización técnica del equipo y la
         generación de reportes con nuestra herramienta
-      </p>
+      </h3>
       <div class="flex gap-4 py-2">
-        <button type="button" class="px-6 py-3 bg-indigo-500">
+        <button type="button" class="px-6 py-3 shadow-lg shadow-indigo-300 bg-indigo-600 border border-gray-100 rounded-lg font-medium text-white">
           Empezar gratis
         </button>
-        <button type="button" class="px-6 py-3 bg-slate-200">Ver demo</button>
+        <button type="button" class="px-6 py-3 bg-slate-200 border font-medium border-gray-100 rounded-lg">Ver demo</button>
       </div>
     </section>
 
     <!-- Features Section -->
-    <section id="funciones" class="max-w-7xl text-center">
-      <h2 class="text-3xl font-bold">Funciones</h2>
-      <h3 class="text-xl font-semibold pt-2 pb-8">
+    <section id="funciones" class="max-w-7xl text-center py-20 bg-gray-50 rounded-lg">
+      <h2 class="text-3xl font-bold text-gray-900">Funciones</h2>
+      <h3 class="text-lg text-gray-600 pt-2 pb-8">
         Descubre las funciones principales de TaskFlow
       </h3>
 
       <div class="grid grid-cols-3 grid-rows-2 gap-5 text-start mx-8 px-6 py-4">
         <div
-          class="flex flex-col items-start justify-start p-6 border-black border-2 gap-2"
+          class="bg-white flex flex-col items-start justify-start p-6 border-gray-100 border rounded-xl gap-2 shadow-sm"
         >
           <svg
-            class="bg-violet-200 fill-indigo-600 w-12 p-1"
+            class="bg-violet-200 fill-indigo-600 w-12 p-1 rounded-xl"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 -960 960 960"
           >
@@ -75,18 +76,18 @@
               d="M280-280h80v-400h-80v400Zm320-80h80v-320h-80v320ZM440-480h80v-200h-80v200ZM200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Zm0-560v560-560Z"
             />
           </svg>
-          <h3 class="text-xl font-bold">Kanban Boards</h3>
-          <p class="text-gray-700 leading-relaxed">
+          <h3 class="text-lg font-semibold">Kanban Boards</h3>
+          <p class="text-sm text-gray-500 leading-relaxed">
             Aprovecha los tableros Kanban para gestionar las tareas de tus
             proyectos de manera rápida y efectiva.
           </p>
         </div>
 
         <div
-          class="flex flex-col items-start justify-start p-6 border-black border-2 gap-2"
+          class="bg-white flex flex-col items-start justify-start p-6 shadow-sm border-gray-100 border rounded-xl gap-2"
         >
           <svg
-            class="bg-violet-200 fill-indigo-600 w-12 p-1"
+            class="bg-violet-200 fill-indigo-600 w-12 p-1 rounded-xl"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 -960 960 960"
           >
@@ -94,18 +95,18 @@
               d="m612-292 56-56-148-148v-184h-80v216l172 172ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-400Zm0 320q133 0 226.5-93.5T800-480q0-133-93.5-226.5T480-800q-133 0-226.5 93.5T160-480q0 133 93.5 226.5T480-160Z"
             />
           </svg>
-          <h3 class="text-xl font-bold">Time Tracking</h3>
-          <p class="text-gray-700 leading-relaxed">
+          <h3 class="text-lg font-semibold">Time Tracking</h3>
+          <p class="text-sm text-gray-500 leading-relaxed">
             Registra el tiempo que dedicas a cada tarea y obtén un control
             completo sobre la productividad de tu equipo en tiempo real.
           </p>
         </div>
 
         <div
-          class="flex flex-col items-start justify-start p-6 border-black border-2 gap-2"
+          class="bg-white flex flex-col items-start justify-start p-6 shadow-sm border-gray-100 border rounded-xl gap-2"
         >
           <svg
-            class="bg-violet-200 fill-indigo-600 w-12 p-1"
+            class="bg-violet-200 fill-indigo-600 w-12 p-1 rounded-xl"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 -960 960 960"
           >
@@ -113,18 +114,18 @@
               d="M880-80 720-240H320q-33 0-56.5-23.5T240-320v-40h440q33 0 56.5-23.5T760-440v-280h40q33 0 56.5 23.5T880-640v560ZM160-473l47-47h393v-280H160v327ZM80-280v-520q0-33 23.5-56.5T160-880h440q33 0 56.5 23.5T680-800v280q0 33-23.5 56.5T600-440H240L80-280Zm80-240v-280 280Z"
             />
           </svg>
-          <h3 class="text-xl font-bold">Chat Integrado</h3>
-          <p class="text-gray-700 leading-relaxed">
+          <h3 class="text-lg font-semibold">Chat Integrado</h3>
+          <p class="text-sm text-gray-500 leading-relaxed">
             Comunícate con tu equipo sin salir de la plataforma, manteniendo
             todas las conversaciones organizadas por proyecto.
           </p>
         </div>
 
         <div
-          class="flex flex-col items-start justify-start p-6 border-black border-2 gap-2"
+          class="bg-white flex flex-col items-start justify-start p-6 shadow-sm border-gray-100 border rounded-xl gap-2"
         >
           <svg
-            class="bg-violet-200 fill-indigo-600 w-12 p-1"
+            class="bg-violet-200 fill-indigo-600 w-12 p-1 rounded-xl"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 -960 960 960"
           >
@@ -132,18 +133,18 @@
               d="M80-120v-80h800v80H80Zm40-120v-280h120v280H120Zm200 0v-480h120v480H320Zm200 0v-360h120v360H520Zm200 0v-600h120v600H720Z"
             />
           </svg>
-          <h3 class="text-xl font-bold">Informes y Métricas</h3>
-          <p class="text-gray-700 leading-relaxed">
+          <h3 class="text-lg font-semibold">Informes y Métricas</h3>
+          <p class="text-sm text-gray-500 leading-relaxed">
             Visualiza el rendimiento con estadísticas claras y toma decisiones
             basadas en datos en tiempo real.
           </p>
         </div>
 
         <div
-          class="flex flex-col items-start justify-start p-6 border-black border-2 gap-2"
+          class="bg-white flex flex-col items-start justify-start p-6 shadow-sm border-gray-100 border rounded-xl gap-2"
         >
           <svg
-            class="bg-violet-200 fill-indigo-600 w-12 p-1"
+            class="bg-violet-200 fill-indigo-600 w-12 p-1 rounded-xl"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 -960 960 960"
           >
@@ -151,18 +152,18 @@
               d="M760-600q-57 0-99-34t-56-86H354q-11 42-41.5 72.5T240-606v251q52 14 86 56t34 99q0 66-47 113T200-40q-66 0-113-47T40-200q0-57 34-99t86-56v-251q-52-14-86-56t-34-98q0-66 47-113t113-47q56 0 98 34t56 86h251q14-52 56-86t99-34q66 0 113 47t47 113q0 66-47 113t-113 47ZM200-120q33 0 56.5-24t23.5-56q0-33-23.5-56.5T200-280q-32 0-56 23.5T120-200q0 32 24 56t56 24Zm0-560q33 0 56.5-23.5T280-760q0-33-23.5-56.5T200-840q-32 0-56 23.5T120-760q0 33 24 56.5t56 23.5ZM760-40q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113T760-40Zm0-80q33 0 56.5-24t23.5-56q0-33-23.5-56.5T760-280q-33 0-56.5 23.5T680-200q0 32 23.5 56t56.5 24Zm0-560q33 0 56.5-23.5T840-760q0-33-23.5-56.5T760-840q-33 0-56.5 23.5T680-760q0 33 23.5 56.5T760-680ZM200-200Zm0-560Zm560 560Zm0-560Z"
             />
           </svg>
-          <h3 class="text-xl font-bold">Integraciones</h3>
-          <p class="text-gray-700 leading-relaxed">
+          <h3 class="text-lg font-semibold">Integraciones</h3>
+          <p class="text-sm text-gray-500 leading-relaxed">
             Conecta TaskFlow con tus herramientas favoritas y automatiza tu
             flujo de trabajo sin esfuerzo.
           </p>
         </div>
 
         <div
-          class="flex flex-col items-start justify-start p-6 border-black border-2 gap-2"
+          class="bg-white flex flex-col items-start justify-start p-6 shadow-sm border-gray-100 border rounded-xl gap-2"
         >
           <svg
-            class="bg-violet-200 fill-indigo-600 w-12 p-1"
+            class="bg-violet-200 fill-indigo-600 w-12 p-1 rounded-xl"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 -960 960 960"
           >
@@ -170,8 +171,8 @@
               d="M722.5-297.5Q740-315 740-340t-17.5-42.5Q705-400 680-400t-42.5 17.5Q620-365 620-340t17.5 42.5Q655-280 680-280t42.5-17.5ZM680-160q31 0 57-14.5t42-38.5q-22-13-47-20t-52-7q-27 0-52 7t-47 20q16 24 42 38.5t57 14.5ZM480-80q-139-35-229.5-159.5T160-516v-244l320-120 320 120v227q-19-8-39-14.5t-41-9.5v-147l-240-90-240 90v188q0 47 12.5 94t35 89.5Q310-290 342-254t71 60q11 32 29 61t41 52q-1 0-1.5.5t-1.5.5Zm200 0q-83 0-141.5-58.5T480-280q0-83 58.5-141.5T680-480q83 0 141.5 58.5T880-280q0 83-58.5 141.5T680-80ZM480-494Z"
             />
           </svg>
-          <h3 class="text-xl font-bold">Seguridad Avanzada</h3>
-          <p class="text-gray-700 leading-relaxed">
+          <h3 class="text-lg font-semibold">Seguridad Avanzada</h3>
+          <p class="text-sm text-gray-500 leading-relaxed">
             Protege tus datos con cifrado avanzado y control de accesos para
             garantizar la máxima seguridad.
           </p>
@@ -180,66 +181,66 @@
     </section>
 
     <!-- Pricing Section -->
-    <section id="precios" class="max-w-7xl text-center py-20">
-      <h2 class="text-3xl font-bold">Planes</h2>
-      <h3 class="text-xl font-semibold pt-2 pb-8">
+    <section id="precios" class="max-w-7xl text-center mt-20 py-20 bg-gray-50 rounded-lg">
+      <h2 class="text-3xl font-bold text-gray-900">Planes</h2>
+      <h3 class="text-lg text-gray-600 pt-2 pb-8">
         Elige el plan que mejor se adapte a tus necesidades
       </h3>
 
       <div class="grid grid-cols-3 gap-5 text-start mx-8 px-6 py-4">
         <div
-          class="flex flex-col items-start justify-start p-6 border-black border-2 gap-2"
+          class="bg-white shadow-sm flex flex-col items-start justify-start p-8 border-gray-100 border-2 rounded-2xl gap-2"
         >
-          <h3 class="text-xl font-bold">Starter</h3>
+          <h3 class="text-lg font-semibold">Starter</h3>
           <h4 class="text-4xl font-bold">0€/mes</h4>
-          <p class="text-gray-700 leading-relaxed">
+          <p class="text-sm text-gray-500 leading-relaxed">
             3 proyectos, 10 tareas por proyecto, 1 GB almacenamiento.
           </p>
-          <button type="button" class="hidden">Seleccionar</button>
+          <button type="button" class="w-full bg-indigo-50 border rounded-lg border-gray-100 text-gray-600 font-medium text-sm py-3 my-4">Seleccionar</button>
         </div>
 
         <div
-          class="relative flex flex-col items-start justify-start p-6 border-black border-2 gap-2"
+          class="relative bg-white flex flex-col items-start justify-start shadow-lg p-8 border-2 border-indigo-500 ring-2 ring-indigo-500 rounded-2xl gap-2"
         >
           <span
             class="absolute -top-3 left-3/12 right-3/12 text-center bg-indigo-700 text-white text-xs font-bold px-3 py-1 rounded-full"
           >
             Más popular
           </span>
-          <h3 class="text-xl font-bold">Pro</h3>
+          <h3 class="text-lg font-semibold">Pro</h3>
           <h4 class="text-4xl font-bold">12€/mes</h4>
-          <p class="text-gray-700 leading-relaxed">
+          <p class="text-sm text-gray-500 leading-relaxed">
             Proyectos y tareas ilimitados, 50 GB, Time tracking, Integraciones.
           </p>
-          <button type="button" class="hidden">Seleccionar</button>
+          <button type="button" class="w-full bg-indigo-600 border rounded-lg border-gray-100 text-white text-sm font-medium py-3 my-4">Seleccionar</button>
         </div>
 
         <div
-          class="flex flex-col items-start justify-start p-6 border-black border-2 gap-2"
+          class="bg-white shadow-sm flex flex-col items-start justify-start p-8 border-gray-100 border-2 rounded-2xl gap-2"
         >
-          <h3 class="text-xl font-bold">Enterprise</h3>
+          <h3 class="text-lg font-semibold">Enterprise</h3>
           <h4 class="text-4xl font-bold">49€/mes</h4>
-          <p class="text-gray-700 leading-relaxed">
+          <p class="text-gray-500 text-sm leading-relaxed">
             Todo en Pro, Almacenamiento ilimitado, SSO & SAML, Soporte 24/7, SLA
             99.9%.
           </p>
-          <button type="button" class="hidden">Seleccionar</button>
+          <button type="button" class="w-full bg-indigo-50 border rounded-lg border-gray-100 text-gray-600 font-medium text-sm py-3 my-4">Seleccionar</button>
         </div>
       </div>
     </section>
 
     <!-- Testimonials Section -->
-    <section id="testimonios" class="max-w-7xl text-center py-20">
+    <section id="testimonios" class="max-w-7xl text-center text-gray-900 my-20 py-20 bg-gray-50 rounded-lg">
       <h2 class="text-3xl font-bold">Testimonios</h2>
-      <h3 class="text-xl font-semibold pt-2 pb-8">
+      <h3 class="text-lg text-gray-600 pt-2 pb-8">
         Lo que los clientes opinan de TaskFlow
       </h3>
 
       <div class="grid grid-cols-3 gap-5 text-start mx-8 px-6 py-4">
         <div
-          class="flex flex-col items-start justify-start p-6 border-black border-2 gap-5"
+          class="bg-white flex flex-col items-start justify-start p-6 gap-5 rounded-xl shadow-sm"
         >
-          <p class="text-md">
+          <p class="text-sm text-gray-500">
             "Desde que usamos TaskFlow, la organización del equipo ha mejorado
             muchísimo. Ahora tenemos total visibilidad de las tareas y los
             plazos se cumplen sin estrés."
@@ -250,16 +251,16 @@
               src="https://i.pravatar.cc/40?img=43"
             />
             <div class="">
-              <h4 class="font-semibold">Laura Martínez</h4>
-              <p class="text-md">Project Manager</p>
+              <h4 class="text-sm font-semibold">Laura Martínez</h4>
+              <p class="text-sm text-gray-500">Project Manager</p>
             </div>
           </div>
         </div>
 
         <div
-          class="flex flex-col items-start justify-start p-6 border-black border-2 gap-5"
+          class="bg-white flex flex-col items-start justify-start p-6 gap-5 rounded-xl shadow-sm"
         >
-          <p class="text-md">
+          <p class="text-sm text-gray-500">
             "El sistema de seguimiento de tiempo y los informes nos han
             permitido optimizar recursos y detectar cuellos de botella
             rápidamente. Es una herramienta imprescindible."
@@ -270,16 +271,16 @@
               src="https://i.pravatar.cc/40?img=12"
             />
             <div class="">
-              <h4 class="font-semibold">Carlos Gómez</h4>
-              <p class="text-md">CTO</p>
+              <h4 class="text-sm font-semibold">Carlos Gómez</h4>
+              <p class="text-sm text-gray-500">CTO</p>
             </div>
           </div>
         </div>
 
         <div
-          class="flex flex-col items-start justify-start p-6 border-black border-2 gap-5"
+          class="bg-white flex flex-col items-start justify-start p-6 gap-5 rounded-xl shadow-sm"
         >
-          <p class="text-md">
+          <p class="text-sm text-gray-500">
             "TaskFlow ha simplificado nuestra comunicación interna. El chat
             integrado y los tableros Kanban hacen que todo fluya de forma
             natural entre los equipos."
@@ -290,8 +291,8 @@
               src="https://i.pravatar.cc/40?img=32"
             />
             <div class="flex flex-col">
-              <h4 class="font-semibold">Ana Rodríguez</h4>
-              <p class="text-md">Head of Operations</p>
+              <h4 class="text-sm font-semibold">Ana Rodríguez</h4>
+              <p class="text-sm text-gray-500">Head of Operations</p>
             </div>
           </div>
         </div>
@@ -305,26 +306,28 @@
         class="max-w-7xl py-20 px-6 flex justify-center absolute -top-45"
       >
         <div
-          class="w-full border bg-blue-200 p-12 mx-8 flex items-center gap-12 justify-center"
+          class="w-full bg-linear-to-r from-indigo-600 via-violet-700 to-purple-600 p-12 mx-8 rounded-lg flex items-center gap-12 justify-center"
         >
           <div class="flex flex-col w-1/2">
-            <h3 class="text-3xl font-bold pb-6">
+            <h3 class="text-3xl text-white font-bold pb-6 ">
               Haz que tu equipo trabaje mejor
             </h3>
-            <p class="text-md leading-relaxed">
+            <p class="text-lg text-white leading-relaxed">
               Prueba TaskFlow gratis y descubre una nueva forma de gestionar tus
-              proyectos sin complicaciones. Centraliza tareas, mejora la
+              proyectos sin complicaciones. 
+              <br>
+              Centraliza tareas, mejora la
               comunicación y gana visibilidad total en cada proyecto.
             </p>
           </div>
 
-          <div class="flex border w-1/2 p-1 gap-6 justify-between">
+          <div class="bg-white/10 flex border rounded-lg border-white/10 w-1/2 p-1 gap-6 justify-between ">
             <input
               type="email"
               placeholder="Introduce tu email"
-              class="outline-none px-2"
+              class="outline-none text-white font-medium px-2"
             />
-            <button type="button" class="px-6 py-3 bg-indigo-500">
+            <button type="button" class="px-6 py-3 text-white bg-indigo-600 border rounded-lg border-indigo-600">
               Empezar ahora
             </button>
           </div>
@@ -332,7 +335,7 @@
       </section>
 
       <!-- Footer -->
-      <footer class="w-full bg-blue-950 text-white py-16 mt-20">
+      <footer class="w-full bg-gray-900 text-white py-16 mt-20">
         <div class="max-w-7xl mx-auto px-14">
           <div class="grid grid-cols-4 gap-20 mt-20 justify-between">
             <div class="flex flex-col gap-4">
@@ -340,33 +343,33 @@
                 <img class="w-8" src="/logo.png" />
                 <span class="text-xl font-bold">TaskFlow</span>
               </div>
-              <p class="text-sm text-gray-300 leading-relaxed">
+              <p class="text-sm text-gray-400 leading-relaxed">
                 Gestiona proyectos, organiza tareas y mejora la productividad de
                 tu equipo con una sola herramienta.
               </p>
             </div>
 
             <div class="flex flex-col gap-3">
-              <h4 class="font-semibold">Producto</h4>
-              <a href="#" class="text-gray-300 text-sm">Funciones</a>
-              <a href="#" class="text-gray-300 text-sm">Precios</a>
-              <a href="#" class="text-gray-300 text-sm">Integraciones</a>
-              <a href="#" class="text-gray-300 text-sm">Changelog</a>
+              <h4 class="text-lg font-semibold">Producto</h4>
+              <a href="#" class="text-gray-400 text-sm">Funciones</a>
+              <a href="#" class="text-gray-400 text-sm">Precios</a>
+              <a href="#" class="text-gray-400 text-sm">Integraciones</a>
+              <a href="#" class="text-gray-400 text-sm">Changelog</a>
             </div>
 
             <div class="flex flex-col gap-3">
-              <h4 class="font-semibold">Empresa</h4>
-              <a href="#" class="text-gray-300 text-sm">Sobre nosotros</a>
-              <a href="#" class="text-gray-300 text-sm">Blog</a>
-              <a href="#" class="text-gray-300 text-sm">Careers</a>
-              <a href="#" class="text-gray-300 text-sm">Contacto</a>
+              <h4 class="text-lg font-semibold">Empresa</h4>
+              <a href="#" class="text-gray-400 text-sm">Sobre nosotros</a>
+              <a href="#" class="text-gray-400 text-sm">Blog</a>
+              <a href="#" class="text-gray-400 text-sm">Careers</a>
+              <a href="#" class="text-gray-400 text-sm">Contacto</a>
             </div>
 
             <div class="flex flex-col gap-3">
-              <h4 class="font-semibold">Legal</h4>
-              <a href="#" class="text-gray-300 text-sm">Privacidad</a>
-              <a href="#" class="text-gray-300 text-sm">Términos</a>
-              <a href="#" class="text-gray-300 text-sm">Cookies</a>
+              <h4 class="text-lg font-semibold">Legal</h4>
+              <a href="#" class="text-gray-400 text-sm">Privacidad</a>
+              <a href="#" class="text-gray-400 text-sm">Términos</a>
+              <a href="#" class="text-gray-400 text-sm">Cookies</a>
             </div>
           </div>
 
